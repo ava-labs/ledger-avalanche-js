@@ -3,8 +3,8 @@
 # that depend on this package.
 overrides:
   # jest 30 still asks for glob 10 and 13
-  glob: ^14.0.9
-  "minimatch@>=9.0.0 <11.0.8": ^11.0.12
+  glob: ^14.0.6
+  "minimatch@>=9.0.0 <11.0.8": ^11.0.8
   # @ledgerhq/device-management-kit pins uuid 11.0.3
   uuid: ^11.1.1
   # ethers 6.14.1 (pinned by the @ledgerhq kits) pins ws 8.17.1
